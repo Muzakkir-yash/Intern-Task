@@ -1,0 +1,25 @@
+{
+  "header": {
+    "title": "Welcome Title",
+    "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80"
+  },
+  "navLinks": [
+    {
+      "label": "Link One",
+      "href": "#"
+    },
+    {
+      "label": "Link Two",
+      "href": "#"
+    },
+    {
+      "label": "Link Three",
+      "href": "#"
+    }
+  ],
+  "footer": {
+    "email": "hello@example.com",
+    "phone": "+1 (555) 000-0000",
+    "address": "123 Demo Street, City"
+  }
+}
